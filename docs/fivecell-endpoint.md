@@ -34,3 +34,5 @@ Reproduce from the repository root (Python standard library):
 ```bash
 python3 benchmarks/analyze_fivecell_endpoint.py
 ```
+
+[Permutation analysis and signed boundary-state test](fivecell-symmetry.md)
