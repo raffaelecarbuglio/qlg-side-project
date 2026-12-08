@@ -19,12 +19,12 @@ BF validation, and EPRL shell/order checks through Delta l=12.
 
 The [next refinement protocol](docs/continuum-protocol.md) specifies a
 same-boundary 1-to-5 effective amplitude, separate regulators, and explicit
-stopping conditions. The first [regulated five-cell calculation](docs/fivecell-effective-amplitude.md)
-now retains all 32 half-spin boundary coefficients at K=1/2,1, with exact
-finite sums and independent smallest-cutoff checks. K=1/2 has now also been
-evaluated at auxiliary cutoff 12 in both frames; representative K=1 and
-K=3/2 vertices have been timed. Regulator removal and later refinement
-levels remain unimplemented.
+stopping conditions. The [completed finite-cutoff study](docs/fivecell-endpoint.md)
+compares all 32 half-spin boundary coefficients before and after the
+one-to-five subdivision, through K=3/2 at auxiliary cutoffs 8 and 12.
+Its [conventions and validation](docs/fivecell-effective-amplitude.md) and
+raw outputs are archived. Regulator removal and later refinement levels
+remain unimplemented.
 
 ## First run
 
