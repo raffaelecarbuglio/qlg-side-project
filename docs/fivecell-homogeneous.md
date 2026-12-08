@@ -29,3 +29,5 @@ Projecting both amplitudes first gives −1.061% / −1.074% in the final row at
 This rules out a claim that mixed entries are *necessary* to detect a rotation within this fully symmetric sector. It does not imply the old work reported the rotation, that the full EPRL vector has exact permutation symmetry at finite cutoff, or that the change survives cutoff removal.
 
 Reproduce from the repository root with `python benchmarks/fivecell_homogeneous.py` (SymPy and NumPy). [Earlier symmetry audit](fivecell-symmetry.md).
+
+[Follow-up: paired public trials and a matched one-cell reference](fivecell-public-comparison.md).
