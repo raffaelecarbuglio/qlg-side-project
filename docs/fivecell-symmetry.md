@@ -47,3 +47,5 @@ Reproduce with NumPy and SymPy from the repository root:
 ```bash
 python benchmarks/fivecell_symmetry.py
 ```
+
+[Exact follow-up: what the two homogeneous readings can distinguish](fivecell-homogeneous.md).
