@@ -1,5 +1,5 @@
 """One local second 1->5 move; all spins in twice-spin units internally."""
-import argparse, json, time, math, tempfile
+import argparse, json, time, math, tempfile, hashlib
 from functools import lru_cache
 from itertools import combinations as C
 from pathlib import Path
@@ -59,7 +59,7 @@ class Raw(dict):
         t=time.monotonic();self[key]=self.b.vertex(key,self.L);self.sec+=time.monotonic()-t
         return self[key]
 
-def run(b,k,L,raw,check,child=0):
+def run(b,k,L,raw,check,child=0,checkpoint=None):
     tic=time.monotonic();pre=(len(raw),raw.sec)
     outer=children(ROOT[::-1],5)
     outer=outer[child:]+outer[:child]; target=outer[0]
@@ -85,13 +85,28 @@ def run(b,k,L,raw,check,child=0):
         context=tuple(s[f] for f in patch.faces)
         if context not in blocks:
             started=time.monotonic();nnew=len(raw);native=raw.sec
-            accum=np.zeros_like(arr[0],dtype=np.longdouble);n=0
-            for r in patch.rows(context):
-                ss=s|r
-                accum+=pref(r,sg9,r)*glue([A(v,ss) for v in n9[:5]],inp9[:5],inp[0])
-                n+=1
-            blocks[context]=(np.asarray(accum,float),n);actual_inner+=n
-            times.append(dict(context=context,assignments=n,new_vertices=len(raw)-nnew,native_s=raw.sec-native,seconds=time.monotonic()-started))
+            saved=(checkpoint/(''.join(map(str,context))+'.npz')) if checkpoint else None
+            if saved is not None and saved.exists():
+                with np.load(saved,allow_pickle=False) as data:
+                    accum=data['block'];n=int(data['n'])
+                    assert accum.shape==arr[0].shape and n>0 and np.isfinite(accum).all()
+                reused=True
+            else:
+                accum=np.zeros_like(arr[0],dtype=np.longdouble);n=0
+                for r in patch.rows(context):
+                    ss=s|r
+                    accum+=pref(r,sg9,r)*glue([A(v,ss) for v in n9[:5]],inp9[:5],inp[0])
+                    n+=1
+                accum=np.asarray(accum,float);reused=False
+                assert n>0 and np.isfinite(accum).all()
+                if saved is not None:
+                    with tempfile.NamedTemporaryFile(dir=checkpoint,delete=False) as tmp:
+                        np.savez(tmp,block=accum,n=n)
+                    Path(tmp.name).replace(saved)
+            blocks[context]=(accum,n);actual_inner+=n
+            times.append(dict(context=context,assignments=n,new_vertices=len(raw)-nnew,native_s=raw.sec-native,seconds=time.monotonic()-started,reused=reused))
+            if k==3 and (len(blocks)%16==0 or len(blocks) in (1,367)):
+                print(f'{len(blocks)}/367 blocks, {actual_inner} inner terms, {len(raw)} vertices, {time.monotonic()-tic:.1f} s',flush=True)
         block,n=blocks[context];ntotal+=n;nsingle+=1
         w9+=pref(s,sg9,row)*glue([block,*arr[1:]],inp,boundary)
         if check:
@@ -99,7 +114,7 @@ def run(b,k,L,raw,check,child=0):
                 ss=s|r
                 phase=matrix_phase(walks,ss)
                 wd+=phase*math.prod(ss[f]+1 for f in nine['face_indices'])*glue([A(v,ss) for v in n9],inp9,boundary)
-    assert (nsingle,len(blocks),actual_inner,ntotal)=={1:(16,8,128,256),2:(721,81,43591,391217)}[k]
+    assert (nsingle,len(blocks),actual_inner,ntotal)=={1:(16,8,128,256),2:(721,81,43591,391217),3:(7919,367,2567296,56738207)}[k]
     err=float(np.max(abs(w9-wd))/np.max(abs(w9))) if check else None
     if check: assert err<1e-10,err
     Q=np.array((D*kron(*(local(order,nbr(i)) for i,order in enumerate(paper_orders())))*D.inv())[:,[0,31]].T,float)
@@ -109,12 +124,12 @@ def run(b,k,L,raw,check,child=0):
         a,bb=Q@vec
         levels[name]=dict(entries=vec.tolist(),channels=[a,bb],ratio=bb/a)
     return dict(K=k/2,L=L,levels=levels,direct_max_relative_error=err,assignments=ntotal,
-        contexts=len(blocks),inner_assignments_after_reuse=actual_inner,new_vertices=len(raw)-pre[0],
+        outer_assignments=nsingle,contexts=len(blocks),inner_assignments_after_reuse=actual_inner,new_vertices=len(raw)-pre[0],
         native_s=raw.sec-pre[1],seconds=time.monotonic()-tic,context_timings=times)
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('library',type=Path);p.add_argument('tables',type=Path);p.add_argument('output',type=Path)
-    p.add_argument('--dl',type=int,nargs='+',default=[0,1,2]);p.add_argument('--two-k',type=int,nargs='+',choices=[1,2],default=[1,2]);p.add_argument('--child',type=int,choices=range(5),default=0);args=p.parse_args()
+    p.add_argument('--dl',type=int,nargs='+',default=[0,1,2]);p.add_argument('--two-k',type=int,nargs='+',choices=[1,2,3],default=[1,2]);p.add_argument('--child',type=int,choices=range(5),default=0);p.add_argument('--checkpoints',type=Path,help='optional reusable directory for completed interface tensors');args=p.parse_args()
     res=dict(gamma=.1,selected_child=args.child,rho='default gamma*(j+1) build required',library_sha256=digest(args.library),runs=[])
     with tempfile.TemporaryDirectory() as work:
         for f in args.tables.iterdir():
@@ -123,7 +138,14 @@ def main():
             for L in args.dl:
                 raw=Raw(b,L)
                 for k in args.two_k:
-                    rec=run(b,k,L,raw,k==1,args.child);res['runs'].append(rec)
+                    dest=None
+                    if args.checkpoints is not None:
+                        # Bind intermediate files to the numerical inputs and source.
+                        signature=(res['library_sha256'],digest(__file__),L,k,args.child,
+                                   [(f.name,digest(f)) for f in sorted(args.tables.iterdir()) if f.suffix in ('.3j','.6j')])
+                        dest=args.checkpoints/hashlib.sha256(json.dumps(signature).encode()).hexdigest()
+                        dest.mkdir(parents=True,exist_ok=True)
+                    rec=run(b,k,L,raw,k==1,args.child,dest);res['runs'].append(rec)
                     args.output.write_text(json.dumps(res,indent=2)+'\n')
                     print(L,k,[a['ratio'] for a in rec['levels'].values()],rec['seconds'],flush=True)
 if __name__=='__main__':main()

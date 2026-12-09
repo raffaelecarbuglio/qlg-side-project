@@ -19,6 +19,8 @@ The first center is 5, the second is 6. Starting from the external labels (4,3,2
 | 1 | 2 | -4.01540 | -4.41115 | -4.71858 | +9.86% | +6.97% |
 | 1 | 4 | -4.00650 | -4.36794 | -4.68501 | +9.02% | +7.26% |
 
+The [K = 3/2 follow-up](ninecell-k3-l4.md) extends the L = 4 comparison to a third internal cutoff.
+
 ## Checks and cost
 
 - Keep all 32 external intertwiner coefficients. For the grouped sum, first sum over the ten new internal face spins and the internal intertwiners of the selected daughter, leaving its five tetrahedral indices open. Store this tensor once for each distinct ten-spin interface. The old internal faces get their weights exactly once in the outer sum.
