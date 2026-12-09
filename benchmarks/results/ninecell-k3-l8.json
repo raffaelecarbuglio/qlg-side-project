@@ -1,0 +1,7120 @@
+{
+  "gamma": 0.1,
+  "selected_child": 0,
+  "rho": "default gamma*(j+1) build required",
+  "library_sha256": "bc43dcaf7a249ce664a6db4c600926a6d58dee7a8bf83ea4134a7d0ed997c990",
+  "runs": [
+    {
+      "K": 1.5,
+      "L": 8,
+      "levels": {
+        "one": {
+          "entries": [
+            0.000835937316716195,
+            1.512090921696776e-18,
+            -8.708388159044687e-19,
+            0.0008359373167161934,
+            -8.88968650848553e-21,
+            2.487825107915151e-06,
+            -3.441482067038156e-06,
+            -9.726164756054822e-19,
+            -4.1294557654930404e-07,
+            -3.203067827256495e-06,
+            2.726239347693904e-06,
+            4.129455765467025e-07,
+            -2.726239347696255e-06,
+            -0.00048447792690404855,
+            -0.00048447792690404606,
+            0.0005567006836812745,
+            -4.129455765495672e-07,
+            3.2030678272568256e-06,
+            -2.726239347697987e-06,
+            4.1294557654642084e-07,
+            2.726239347695341e-06,
+            -0.0004844779269040481,
+            -0.0004844779269040473,
+            -0.0005567006836812733,
+            0.0008364141451957583,
+            -1.6890061555897278e-19,
+            -2.534361236841741e-18,
+            -0.00028243970086217846,
+            7.65756442974761e-19,
+            -0.0005559854409619314,
+            0.0005559854409619295,
+            9.788566945332648e-19
+          ],
+          "channels": [
+            0.00021120781936965558,
+            -0.0008451656703677726
+          ],
+          "ratio": -4.001583241047364
+        },
+        "five": {
+          "entries": [
+            8.909362735064267e-16,
+            8.508024162895754e-31,
+            2.1035588503311056e-30,
+            8.909362735064289e-16,
+            2.0867659775040273e-31,
+            -1.8897022823178736e-17,
+            1.889702282317708e-17,
+            6.989356816321546e-32,
+            2.0351391855304632e-30,
+            1.8897022823177475e-17,
+            -1.889702282318013e-17,
+            5.343894199432053e-31,
+            1.8897022823177164e-17,
+            -5.034720961258957e-16,
+            -5.034720961258946e-16,
+            6.002565232786788e-16,
+            8.149727385571627e-31,
+            -1.889702282317846e-17,
+            1.8897022823177488e-17,
+            -5.456298098710054e-31,
+            -1.8897022823178748e-17,
+            -5.034720961258915e-16,
+            -5.034720961258957e-16,
+            -6.002565232786786e-16,
+            8.90936273506429e-16,
+            -5.675900332214012e-31,
+            5.28115067819348e-31,
+            -2.717827274045737e-16,
+            6.101003033789412e-32,
+            -6.002565232786784e-16,
+            6.002565232786787e-16,
+            1.9922507866278553e-31
+          ],
+          "channels": [
+            2.085613012592198e-16,
+            -8.974414700410795e-16
+          ],
+          "ratio": -4.30301050397482
+        },
+        "nine": {
+          "entries": [
+            1.3380182159828745e-26,
+            -5.455232293604497e-28,
+            -5.455232293604395e-28,
+            1.4010098126469734e-26,
+            1.8336018011005465e-42,
+            -8.627082330351558e-28,
+            8.627082330351746e-28,
+            2.318148750138838e-41,
+            -2.0119378884327341e-41,
+            8.627082330351759e-28,
+            -8.627082330352207e-28,
+            -4.3585580062212335e-42,
+            -8.21657169262195e-29,
+            -7.590649094115422e-27,
+            -7.590649094115453e-27,
+            8.682760878696862e-27,
+            1.3437838125578512e-41,
+            -2.327922663942544e-28,
+            2.3279226639423276e-28,
+            -7.140341627637201e-42,
+            -1.1776662163556448e-27,
+            -7.590649094115318e-27,
+            -7.590649094115386e-27,
+            -8.682760878696789e-27,
+            1.3380182159828796e-26,
+            5.455232293604679e-28,
+            5.455232293604918e-28,
+            -3.519755064776362e-27,
+            -7.21980810203863e-42,
+            -9.627634828658189e-27,
+            9.627634828658138e-27,
+            2.112574937946947e-41
+          ],
+          "channels": [
+            2.9342328526711123e-27,
+            -1.3621620738543956e-26
+          ],
+          "ratio": -4.64231075803811
+        }
+      },
+      "direct_max_relative_error": null,
+      "assignments": 56738207,
+      "outer_assignments": 7919,
+      "contexts": 367,
+      "inner_assignments_after_reuse": 2567296,
+      "new_vertices": 25497,
+      "native_s": 14232.7178837955,
+      "seconds": 14652.02164647542,
+      "context_timings": [
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 4725,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.01925789937376976,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "assignments": 3984,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.02444508485496044,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "assignments": 4800,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.016337066888809204,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            2,
+            0
+          ],
+          "assignments": 4800,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.019071418792009354,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 5961,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.015444448217749596,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 5708,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.014139322564005852,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            2,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.020198583602905273,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            2,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.014938481152057648,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            2,
+            1,
+            1,
+            3,
+            3
+          ],
+          "assignments": 5690,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.01282314769923687,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            3,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 5959,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.04465501569211483,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "assignments": 3984,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.018482327461242676,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            2
+          ],
+          "assignments": 4800,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.038226399570703506,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            2,
+            1,
+            0
+          ],
+          "assignments": 4800,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.01036497950553894,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 5961,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.02711005136370659,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "assignments": 4725,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.023677252233028412,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            2,
+            1
+          ],
+          "assignments": 5708,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.01988832652568817,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            2,
+            3
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.005035385489463806,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            0,
+            1
+          ],
+          "assignments": 5708,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.010637529194355011,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            0,
+            3
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.013659672811627388,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 7052,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.020418772473931313,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 7007,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.00945848785340786,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          "assignments": 4800,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.01704702526330948,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            2
+          ],
+          "assignments": 5961,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.022469768300652504,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            1,
+            0,
+            3,
+            2
+          ],
+          "assignments": 5959,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.011474693194031715,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          "assignments": 5762,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.004887903109192848,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 7366,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.018492233008146286,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            1,
+            2,
+            3,
+            0
+          ],
+          "assignments": 5758,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.0045740436762571335,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.004360092803835869,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            3,
+            1,
+            0,
+            2,
+            1
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.004725899547338486,
+          "reused": true
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            3,
+            1,
+            0,
+            2,
+            3
+          ],
+          "assignments": 5690,
+          "new_vertices": 1286,
+          "native_s": 1744.2292769178748,
+          "seconds": 1747.5284042805433,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            3,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 7018,
+          "new_vertices": 1083,
+          "native_s": 454.0237932000309,
+          "seconds": 456.932639522478,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            3,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 7015,
+          "new_vertices": 406,
+          "native_s": 221.3814823590219,
+          "seconds": 223.5086436793208,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 5708,
+          "new_vertices": 871,
+          "native_s": 311.35859617590904,
+          "seconds": 313.7536815609783,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            0,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 5683,
+          "new_vertices": 312,
+          "native_s": 130.1705882139504,
+          "seconds": 131.8875556960702,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            0,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 5683,
+          "new_vertices": 676,
+          "native_s": 668.3048256114125,
+          "seconds": 670.1249864287674,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            0,
+            1,
+            3,
+            1,
+            3
+          ],
+          "assignments": 5690,
+          "new_vertices": 365,
+          "native_s": 195.85709695331752,
+          "seconds": 197.38595667481422,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "assignments": 4800,
+          "new_vertices": 494,
+          "native_s": 156.20040111616254,
+          "seconds": 157.80155088566244,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "assignments": 5961,
+          "new_vertices": 719,
+          "native_s": 667.4029225185513,
+          "seconds": 669.3497354350984,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            0
+          ],
+          "assignments": 5762,
+          "new_vertices": 312,
+          "native_s": 115.32530284486711,
+          "seconds": 116.86246527917683,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 7366,
+          "new_vertices": 407,
+          "native_s": 184.4715385120362,
+          "seconds": 186.19309913739562,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            1,
+            1,
+            3,
+            0,
+            2
+          ],
+          "assignments": 5959,
+          "new_vertices": 312,
+          "native_s": 131.0947212688625,
+          "seconds": 132.43194199167192,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            1,
+            1,
+            3,
+            2,
+            0
+          ],
+          "assignments": 5758,
+          "new_vertices": 312,
+          "native_s": 131.8852885235101,
+          "seconds": 133.1507990695536,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            1,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 7355,
+          "new_vertices": 406,
+          "native_s": 225.19224844872952,
+          "seconds": 226.88069268129766,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 7052,
+          "new_vertices": 312,
+          "native_s": 114.21116515994072,
+          "seconds": 116.03842366300523,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 7007,
+          "new_vertices": 406,
+          "native_s": 221.41221436299384,
+          "seconds": 223.11296580918133,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            2,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 7018,
+          "new_vertices": 676,
+          "native_s": 285.3482786267996,
+          "seconds": 287.4059529155493,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            2,
+            1,
+            1,
+            3,
+            3
+          ],
+          "assignments": 7015,
+          "new_vertices": 365,
+          "native_s": 194.77624665945768,
+          "seconds": 196.38352945260704,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            2,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0388396475464106,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            2,
+            1,
+            3,
+            1,
+            3
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0509594473987818,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            2,
+            1,
+            3,
+            3,
+            1
+          ],
+          "assignments": 7032,
+          "new_vertices": 365,
+          "native_s": 197.6121102143079,
+          "seconds": 199.16572416760027,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "assignments": 7005,
+          "new_vertices": 364,
+          "native_s": 255.92964831367135,
+          "seconds": 257.3997573442757,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            3,
+            1,
+            1,
+            2,
+            0
+          ],
+          "assignments": 5758,
+          "new_vertices": 312,
+          "native_s": 131.7625049315393,
+          "seconds": 133.05051706917584,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            3,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 7355,
+          "new_vertices": 406,
+          "native_s": 217.7723232600838,
+          "seconds": 219.36114685237408,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            3,
+            1,
+            3,
+            2,
+            0
+          ],
+          "assignments": 5760,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7829507607966661,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            3,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 7346,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9711384158581495,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            3,
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 5959,
+          "new_vertices": 1031,
+          "native_s": 448.07306833192706,
+          "seconds": 450.33875798247755,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            3,
+            1,
+            1,
+            2,
+            0,
+            1
+          ],
+          "assignments": 5683,
+          "new_vertices": 312,
+          "native_s": 114.86990806646645,
+          "seconds": 116.45603583194315,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            3,
+            1,
+            1,
+            2,
+            0,
+            3
+          ],
+          "assignments": 5690,
+          "new_vertices": 677,
+          "native_s": 325.3207333907485,
+          "seconds": 327.07484908029437,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            3,
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0516501758247614,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            3,
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0320009402930737,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            3,
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          "assignments": 5758,
+          "new_vertices": 312,
+          "native_s": 132.18361723423004,
+          "seconds": 133.67757434025407,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            3,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 7355,
+          "new_vertices": 406,
+          "native_s": 219.98415442183614,
+          "seconds": 221.59889051131904,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            3,
+            2,
+            1,
+            2,
+            3,
+            0
+          ],
+          "assignments": 5760,
+          "new_vertices": 312,
+          "native_s": 132.25425333157182,
+          "seconds": 133.50843202508986,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            3,
+            2,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 7346,
+          "new_vertices": 406,
+          "native_s": 222.63128742016852,
+          "seconds": 224.22629334032536,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            3,
+            3,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 7032,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2590750195086002,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            0,
+            1,
+            3,
+            3,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 7005,
+          "new_vertices": 364,
+          "native_s": 250.02266118489206,
+          "seconds": 251.47830918245018,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "assignments": 3984,
+          "new_vertices": 494,
+          "native_s": 156.2084139585495,
+          "seconds": 157.78151996806264,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            2,
+            1
+          ],
+          "assignments": 4800,
+          "new_vertices": 312,
+          "native_s": 115.43312584236264,
+          "seconds": 116.75318722054362,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "assignments": 4800,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.8693438153713942,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 5961,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.8718907665461302,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "assignments": 4725,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2485015261918306,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            2
+          ],
+          "assignments": 5708,
+          "new_vertices": 624,
+          "native_s": 228.62688278965652,
+          "seconds": 230.32390995137393,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            3,
+            2
+          ],
+          "assignments": 5683,
+          "new_vertices": 312,
+          "native_s": 131.39184563979506,
+          "seconds": 132.9843495823443,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            1,
+            0
+          ],
+          "assignments": 5708,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.4923060089349747,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 7052,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2649005595594645,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            3,
+            0
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 3.5391247645020485,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 7007,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1463393680751324,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            2,
+            1,
+            0,
+            0,
+            1
+          ],
+          "assignments": 4800,
+          "new_vertices": 312,
+          "native_s": 114.23081873729825,
+          "seconds": 115.52708373963833,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "assignments": 5961,
+          "new_vertices": 407,
+          "native_s": 182.6775990575552,
+          "seconds": 184.1289156768471,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            2,
+            1,
+            0,
+            2,
+            3
+          ],
+          "assignments": 5959,
+          "new_vertices": 312,
+          "native_s": 129.361192708835,
+          "seconds": 130.6873562708497,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            2,
+            1,
+            2,
+            0,
+            1
+          ],
+          "assignments": 5762,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7980006672441959,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            2,
+            1,
+            2,
+            0,
+            3
+          ],
+          "assignments": 5758,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.8343932330608368,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 7366,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1823721565306187,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            2,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1212347112596035,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            3,
+            1,
+            0,
+            1,
+            2
+          ],
+          "assignments": 5683,
+          "new_vertices": 676,
+          "native_s": 282.40189716778696,
+          "seconds": 284.1746449880302,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            3,
+            1,
+            0,
+            3,
+            2
+          ],
+          "assignments": 5690,
+          "new_vertices": 365,
+          "native_s": 193.69936614111066,
+          "seconds": 195.06637085229158,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            3,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0847892314195633,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            3,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0991769134998322,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "assignments": 4725,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.094631802290678,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            2
+          ],
+          "assignments": 5708,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0720467008650303,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "assignments": 5708,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.8404568582773209,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 7052,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2681570667773485,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            3,
+            0,
+            2
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0944988522678614,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            3,
+            2,
+            0
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7949014212936163,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 7007,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0802271012216806,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 7919,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.7037693317979574,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 7838,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.821578212082386,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 7838,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.7311912290751934,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "assignments": 7814,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.5128444992005825,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 7838,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.5457434356212616,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            3
+          ],
+          "assignments": 7814,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.478481862694025,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1
+          ],
+          "assignments": 7814,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.4284941032528877,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            3
+          ],
+          "assignments": 7765,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.316752402111888,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          "assignments": 5708,
+          "new_vertices": 312,
+          "native_s": 115.66713581234217,
+          "seconds": 116.9619181919843,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            2
+          ],
+          "assignments": 7052,
+          "new_vertices": 407,
+          "native_s": 181.68306670710444,
+          "seconds": 183.42155058309436,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "assignments": 7052,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.131686607375741,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 8995,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.589984392747283,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            3,
+            0,
+            2
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.146675057709217,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            3,
+            2,
+            0
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.202143220230937,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 8931,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 2.1603057738393545,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 7838,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.272921796888113,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 7814,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3329166825860739,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 7814,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3394972998648882,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            3
+          ],
+          "assignments": 7841,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3352243956178427,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 7765,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2968494854867458,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            3,
+            1,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3349867518991232,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            3,
+            3,
+            1
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3897928707301617,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            3,
+            3,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.4793590158224106,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "assignments": 4800,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.8458907697349787,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            0,
+            1,
+            0,
+            2,
+            1
+          ],
+          "assignments": 5762,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7794589921832085,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            0,
+            1,
+            0,
+            2,
+            3
+          ],
+          "assignments": 5758,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7924422901123762,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "assignments": 5961,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.154750945046544,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            0,
+            1,
+            2,
+            0,
+            3
+          ],
+          "assignments": 5959,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.8560009896755219,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 7366,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1666505448520184,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            0,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1050657462328672,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "assignments": 5708,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.8022615350782871,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            1,
+            2
+          ],
+          "assignments": 7052,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1232905108481646,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            3,
+            2
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1291274148970842,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            0
+          ],
+          "assignments": 7052,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1090016551315784,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 8995,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.7751126307994127,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            0
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1695800460875034,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 8931,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.9593522790819407,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            0,
+            0,
+            1
+          ],
+          "assignments": 5961,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.792255811393261,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "assignments": 7366,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.17386993765831,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            0,
+            2,
+            3
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1152989584952593,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            2,
+            0,
+            1
+          ],
+          "assignments": 7366,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1577566731721163,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            2,
+            0,
+            3
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.090091336518526,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 9372,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.4663979262113571,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 9339,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.414386359974742,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            0,
+            1,
+            0
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7958293799310923,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            0,
+            1,
+            2
+          ],
+          "assignments": 7007,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9946924243122339,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            0,
+            3,
+            2
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0755445044487715,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            2,
+            1,
+            0
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0585387777537107,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 8931,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.5131769850850105,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            2,
+            3,
+            0
+          ],
+          "assignments": 7032,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.126396607607603,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 8936,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3465545233339071,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            0,
+            1,
+            1,
+            0,
+            2
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0557199660688639,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            0,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0359612759202719,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            0,
+            1,
+            3,
+            0,
+            2
+          ],
+          "assignments": 5690,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0942603647708893,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            0,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0902324058115482,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 7838,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2469661887735128,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 7814,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.313619963824749,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 7765,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2173796724528074,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3213789276778698,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 7814,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3199102487415075,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1,
+            3
+          ],
+          "assignments": 7841,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.6358315479010344,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            3,
+            1
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.369751738384366,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            3,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.4870157837867737,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7714602090418339,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            1,
+            1,
+            0,
+            2
+          ],
+          "assignments": 7007,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.996865825727582,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0543984398245811,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 8931,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.5130812209099531,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            1,
+            3,
+            0,
+            2
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0719087924808264,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            1,
+            3,
+            2,
+            0
+          ],
+          "assignments": 7032,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0420835297554731,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 8936,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3342164158821106,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 7814,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1621679440140724,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 7765,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2524488251656294,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.379475960507989,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1,
+            1,
+            3,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3088826444000006,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.359498182311654,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1,
+            3,
+            1,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.315179267898202,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1,
+            3,
+            3,
+            1
+          ],
+          "assignments": 7815,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2534844260662794,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1,
+            3,
+            3,
+            3
+          ],
+          "assignments": 7790,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1042042672634125,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 5708,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2501954715698957,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 5683,
+          "new_vertices": 312,
+          "native_s": 132.44101668521762,
+          "seconds": 133.71602140180767,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 5683,
+          "new_vertices": 312,
+          "native_s": 130.62303174100816,
+          "seconds": 131.8818610366434,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "assignments": 5690,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.838086599484086,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "assignments": 4800,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.8277603462338448,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "assignments": 5762,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.753752239048481,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            1,
+            1,
+            2,
+            0
+          ],
+          "assignments": 5961,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1078264508396387,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 7366,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0975985042750835,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            1,
+            3,
+            0,
+            2
+          ],
+          "assignments": 5758,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7684822827577591,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            1,
+            3,
+            2,
+            0
+          ],
+          "assignments": 5959,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.834645951166749,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0621767435222864,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 7052,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2956980392336845,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            2,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1235898025333881,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            2,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 7007,
+          "new_vertices": 406,
+          "native_s": 220.38325245305896,
+          "seconds": 221.99418068490922,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            2,
+            1,
+            1,
+            3,
+            3
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0617684815078974,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            2,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.013807225972414,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            2,
+            1,
+            3,
+            1,
+            3
+          ],
+          "assignments": 7032,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.010883430019021,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            2,
+            1,
+            3,
+            3,
+            1
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9886345025151968,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "assignments": 7005,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9395009204745293,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            3,
+            1,
+            1,
+            0,
+            2
+          ],
+          "assignments": 5758,
+          "new_vertices": 312,
+          "native_s": 129.86033932864666,
+          "seconds": 131.09997292235494,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            3,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 7355,
+          "new_vertices": 406,
+          "native_s": 219.25742106884718,
+          "seconds": 220.86296744458377,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            3,
+            1,
+            3,
+            0,
+            2
+          ],
+          "assignments": 5760,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7752644829452038,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            3,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 7346,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9691531006246805,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "assignments": 4800,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.8408989999443293,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            2
+          ],
+          "assignments": 5762,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7440778333693743,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            1,
+            0,
+            3,
+            2
+          ],
+          "assignments": 5758,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7721093948930502,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            1,
+            2,
+            1,
+            0
+          ],
+          "assignments": 5961,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.114079685881734,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 7366,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1111430115997791,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            1,
+            2,
+            3,
+            0
+          ],
+          "assignments": 5959,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.8281292654573917,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.07566786557436,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "assignments": 5708,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.784285556524992,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            0,
+            2,
+            1
+          ],
+          "assignments": 7052,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.415224052965641,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            0,
+            2,
+            3
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.103304309770465,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2,
+            0,
+            1
+          ],
+          "assignments": 7052,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.035011351108551,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2,
+            0,
+            3
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1341826114803553,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 8995,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.4503830298781395,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 8931,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.9585849214345217,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          "assignments": 5961,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7767349239438772,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            2
+          ],
+          "assignments": 7366,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0413422249257565,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            0,
+            3,
+            2
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0168574322015047,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          "assignments": 7366,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0911991354078054,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 9372,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.4008617606014013,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            3,
+            0
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0378175005316734,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 9339,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3460446633398533,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            1,
+            0,
+            0,
+            1
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7751888521015644,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            1,
+            0,
+            2,
+            1
+          ],
+          "assignments": 7007,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9828637987375259,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            1,
+            0,
+            2,
+            3
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9975493494421244,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            1,
+            2,
+            0,
+            1
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0296845082193613,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            1,
+            2,
+            0,
+            3
+          ],
+          "assignments": 7032,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0661190021783113,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 8931,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.5277659948915243,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 8936,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3014034796506166,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 7052,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2985094469040632,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            0,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.097445411607623,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            0,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.02557154558599,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            0,
+            1,
+            1,
+            3,
+            3
+          ],
+          "assignments": 7032,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0292648486793041,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            0,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 7007,
+          "new_vertices": 406,
+          "native_s": 224.5088129620999,
+          "seconds": 226.12659904547036,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            0,
+            1,
+            3,
+            1,
+            3
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0366988237947226,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9991403594613075,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            0,
+            1,
+            3,
+            3,
+            3
+          ],
+          "assignments": 7005,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9426782410591841,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "assignments": 5961,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7845216281712055,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "assignments": 7366,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0479809790849686,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            0
+          ],
+          "assignments": 7366,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0522207356989384,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 9372,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.381516508758068,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            3,
+            0,
+            2
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0189390946179628,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            3,
+            2,
+            0
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0132035929709673,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 9339,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3351228795945644,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 8995,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2795812506228685,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 8931,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.919373769313097,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 8931,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.5105440616607666,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            3,
+            3
+          ],
+          "assignments": 8936,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.294230965897441,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 8931,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.4615359995514154,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            3,
+            1,
+            3
+          ],
+          "assignments": 8936,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2738108672201633,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            3,
+            3,
+            1
+          ],
+          "assignments": 8936,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2628794983029366,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "assignments": 8907,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.197103664278984,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            3,
+            1,
+            1,
+            0,
+            0
+          ],
+          "assignments": 5959,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7966898567974567,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            3,
+            1,
+            1,
+            0,
+            2
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0000391602516174,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            3,
+            1,
+            1,
+            2,
+            0
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0037544444203377,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            3,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 9339,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2837626077234745,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            3,
+            1,
+            3,
+            0,
+            2
+          ],
+          "assignments": 7346,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9772252310067415,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            3,
+            1,
+            3,
+            2,
+            0
+          ],
+          "assignments": 7346,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9761135075241327,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            3,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 9306,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2447635363787413,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            0,
+            1,
+            0,
+            1,
+            2
+          ],
+          "assignments": 5758,
+          "new_vertices": 312,
+          "native_s": 129.72048048116267,
+          "seconds": 130.97729222662747,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            0,
+            1,
+            0,
+            3,
+            2
+          ],
+          "assignments": 5760,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7656768057495356,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 7355,
+          "new_vertices": 406,
+          "native_s": 221.25090635940433,
+          "seconds": 222.87354935705662,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            0,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 7346,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9649133551865816,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7545939013361931,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            1,
+            1,
+            0,
+            2,
+            1
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0244004614651203,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            1,
+            1,
+            0,
+            2,
+            3
+          ],
+          "assignments": 7032,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0446684509515762,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            1,
+            1,
+            2,
+            0,
+            1
+          ],
+          "assignments": 7007,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9841235056519508,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            1,
+            1,
+            2,
+            0,
+            3
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.003057112917304,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 8931,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.4557737968862057,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 8936,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2694509122520685,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          "assignments": 5959,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7855917476117611,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            2,
+            1,
+            0,
+            1,
+            2
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9985831044614315,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            2,
+            1,
+            0,
+            3,
+            2
+          ],
+          "assignments": 7346,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9805275406688452,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.4640282075852156,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 9339,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2889774218201637,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            2,
+            1,
+            2,
+            3,
+            0
+          ],
+          "assignments": 7346,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9773452244699001,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            2,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 9306,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2491228692233562,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            3,
+            1,
+            0,
+            0,
+            1
+          ],
+          "assignments": 5690,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.8195350971072912,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            3,
+            1,
+            0,
+            2,
+            1
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9814334884285927,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            3,
+            1,
+            0,
+            2,
+            3
+          ],
+          "assignments": 7005,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9158165231347084,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            3,
+            1,
+            2,
+            0,
+            1
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9700035247951746,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            3,
+            1,
+            2,
+            0,
+            3
+          ],
+          "assignments": 7005,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9182064067572355,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            3,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 8936,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2365994397550821,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            2,
+            1,
+            3,
+            3,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 8907,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1791736520826817,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            0,
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 5959,
+          "new_vertices": 624,
+          "native_s": 261.7535607162863,
+          "seconds": 263.4938244186342,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            0,
+            1,
+            1,
+            2,
+            1,
+            0
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.04914334975183,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            0,
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0180495083332062,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            0,
+            1,
+            1,
+            2,
+            3,
+            0
+          ],
+          "assignments": 5690,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0741946771740913,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            0,
+            1,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.017488831654191,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            0,
+            2,
+            1,
+            2,
+            0,
+            1
+          ],
+          "assignments": 5758,
+          "new_vertices": 312,
+          "native_s": 129.4944159798324,
+          "seconds": 130.70588937215507,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            0,
+            2,
+            1,
+            2,
+            0,
+            3
+          ],
+          "assignments": 5760,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7631489634513855,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            0,
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 7355,
+          "new_vertices": 406,
+          "native_s": 221.15111948736012,
+          "seconds": 222.75861027091742,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            0,
+            2,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 7346,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.988900126889348,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            0,
+            3,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 7032,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2365857604891062,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            0,
+            3,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 7005,
+          "new_vertices": 364,
+          "native_s": 249.05910807289183,
+          "seconds": 250.53262183256447,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0432808492332697,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0290951393544674,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            0,
+            1,
+            3,
+            2,
+            0
+          ],
+          "assignments": 5690,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.078214444220066,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            0,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.034990981221199,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 7838,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2205200288444757,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 7765,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.200514990836382,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 7814,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2352478560060263,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.297477139160037,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 7814,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2390072625130415,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.3035645876079798,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1
+          ],
+          "assignments": 7841,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2494136039167643,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.470342542976141,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7490738220512867,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            2
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0227537471801043,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "assignments": 7007,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9675649106502533,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 8931,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.4560532793402672,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            2,
+            1,
+            3,
+            0,
+            2
+          ],
+          "assignments": 7032,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0089119356125593,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            2,
+            1,
+            3,
+            2,
+            0
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0033724159002304,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            2,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 8936,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2762829326093197,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 7814,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1549004595726728,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2408852111548185,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 7765,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2588008642196655,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2282821722328663,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2800044193863869,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1,
+            3,
+            1,
+            3
+          ],
+          "assignments": 7815,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1796583998948336,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1,
+            3,
+            3,
+            1
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.308736428618431,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1,
+            3,
+            3,
+            3
+          ],
+          "assignments": 7790,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0894808527082205,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            0,
+            1,
+            0,
+            2,
+            1
+          ],
+          "assignments": 5758,
+          "new_vertices": 312,
+          "native_s": 129.00417245738208,
+          "seconds": 130.24165159650147,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            0,
+            1,
+            0,
+            2,
+            3
+          ],
+          "assignments": 5760,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7550080213695765,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 7355,
+          "new_vertices": 406,
+          "native_s": 220.74766982533038,
+          "seconds": 222.37649066001177,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            0,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 7346,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9647280648350716,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "assignments": 5683,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7526059672236443,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            1,
+            1,
+            0,
+            1,
+            2
+          ],
+          "assignments": 7018,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.018621252849698,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            1,
+            1,
+            0,
+            3,
+            2
+          ],
+          "assignments": 7032,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9941991250962019,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            0
+          ],
+          "assignments": 7007,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9741960521787405,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 8931,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.4610172715038061,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            0
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9827821105718613,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 8936,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2710848599672318,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            2,
+            1,
+            0,
+            0,
+            1
+          ],
+          "assignments": 5959,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7697640545666218,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9765183702111244,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            2,
+            1,
+            0,
+            2,
+            3
+          ],
+          "assignments": 7346,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9586421772837639,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            2,
+            1,
+            2,
+            0,
+            1
+          ],
+          "assignments": 7355,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.978380223736167,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            2,
+            1,
+            2,
+            0,
+            3
+          ],
+          "assignments": 7346,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9648318104445934,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "assignments": 9339,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2818348947912455,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            3
+          ],
+          "assignments": 9306,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2418475076556206,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            3,
+            1,
+            0,
+            1,
+            0
+          ],
+          "assignments": 5690,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7810252550989389,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            3,
+            1,
+            0,
+            1,
+            2
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.942705349996686,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            3,
+            1,
+            0,
+            3,
+            2
+          ],
+          "assignments": 7005,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.904537133872509,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            3,
+            1,
+            2,
+            1,
+            0
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9526712987571955,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            3,
+            1,
+            2,
+            1,
+            2
+          ],
+          "assignments": 8936,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2326683048158884,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            3,
+            1,
+            2,
+            3,
+            0
+          ],
+          "assignments": 7005,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9104491490870714,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            2,
+            3,
+            1,
+            2,
+            3,
+            2
+          ],
+          "assignments": 8907,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1819577254354954,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            0,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 7032,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2495168633759022,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            0,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 7005,
+          "new_vertices": 364,
+          "native_s": 255.31114775501192,
+          "seconds": 256.79379655607045,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 7814,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1584519408643246,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2419630195945501,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            1,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.224030513316393,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "assignments": 7815,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1729454081505537,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 7765,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2589500304311514,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            1,
+            1,
+            3,
+            1,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2335304711014032,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            1,
+            1,
+            3,
+            3,
+            1
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2228994518518448,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            1,
+            1,
+            3,
+            3,
+            3
+          ],
+          "assignments": 7790,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0633847396820784,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          "assignments": 5690,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.7769242990761995,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            2,
+            1,
+            1,
+            0,
+            2
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9429214745759964,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "assignments": 7015,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9363454319536686,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            2,
+            1,
+            1,
+            2,
+            2
+          ],
+          "assignments": 8936,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2182131800800562,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            2,
+            1,
+            3,
+            0,
+            2
+          ],
+          "assignments": 7005,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.9003986716270447,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            2,
+            1,
+            3,
+            2,
+            0
+          ],
+          "assignments": 7005,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 0.8964952286332846,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            2,
+            1,
+            3,
+            2,
+            2
+          ],
+          "assignments": 8907,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1587531249970198,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "assignments": 7841,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.1094960924237967,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            3,
+            1,
+            1,
+            1,
+            3
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.4434924758970737,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            3,
+            1,
+            1,
+            3,
+            1
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2781873550266027,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            3,
+            1,
+            1,
+            3,
+            3
+          ],
+          "assignments": 7790,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.056518604978919,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            3,
+            1,
+            3,
+            1,
+            1
+          ],
+          "assignments": 7789,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.2239695340394974,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            3,
+            1,
+            3,
+            1,
+            3
+          ],
+          "assignments": 7790,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0639211516827345,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            3,
+            1,
+            3,
+            3,
+            1
+          ],
+          "assignments": 7790,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0514501295983791,
+          "reused": false
+        },
+        {
+          "context": [
+            1,
+            1,
+            3,
+            1,
+            3,
+            3,
+            1,
+            3,
+            3,
+            3
+          ],
+          "assignments": 7765,
+          "new_vertices": 0,
+          "native_s": 0.0,
+          "seconds": 1.0338253937661648,
+          "reused": false
+        }
+      ]
+    }
+  ]
+}
